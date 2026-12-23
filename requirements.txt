@@ -1,0 +1,6 @@
+torch>=2.2
+gymnasium[classic-control]>=1.0
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+PyYAML>=6.0
